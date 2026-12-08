@@ -1,6 +1,6 @@
 # Taha Asif
 
-Student Research Engineer at the [Centre for Assistive Technology Rhine-Ruhr (ZAT)](https://zat.nrw/) · B.Sc. Infotronic Systems Engineering at [Rhine-Waal University of Applied Sciences](https://www.hochschule-rhein-waal.de/)
+Student Research Engineer at the [Centre for Assistive Technology Rhine-Ruhr (ZAT)](https://zat.nrw/) until Dec 2026 · B.Sc. Infotronic Systems Engineering at [Rhine-Waal University of Applied Sciences](https://www.hochschule-rhein-waal.de/)
 
 I build desktop and web software, real-time sensor pipelines, and local AI tools that keep user data private on the machine.
 
