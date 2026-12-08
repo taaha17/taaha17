@@ -31,12 +31,16 @@ Streams 16 channels per sensor at 30 Hz from Movella Xsens DOT wearable motion s
 Offline chatbot that answers students' timetable and module questions from 109 pages of university PDFs. It routes each question to timetable data parsed from the PDFs or to hybrid keyword (BM25) and vector (ChromaDB) search, answered by Llama 3.2 on Ollama. Routing accuracy rose from 70% to 90% on a 40-question blind test set; 71 pytest tests, Ruff and a Docker build run in GitHub Actions CI.  
 `Python` · `LangChain` · `ChromaDB` · `Ollama` · `BM25` · `Gradio` · `pytest` · `Docker` · `GitHub Actions`
 
+### [GamesLedger — Full-Stack Game Library](https://github.com/taaha17/games-ledger)
+Game library and review app: search any game through the IGDB API, track it with one of four statuses, rate, review and favorite it, and share a public profile whose stats (status counts, average rating, top genres) are computed in SQL. A validated REST API with filtering, sorting and pagination checks every write against the signed-in user. 48 tests, 20 of them against real PostgreSQL, plus lint, typecheck, build and a Docker smoke test in GitHub Actions CI.  
+`TypeScript` · `Next.js` · `React` · `PostgreSQL` · `Prisma` · `Clerk` · `zod` · `Vitest` · `Docker`
+
 ## Stack
 
 | Area | Tools |
 |---|---|
 | **Programming** | Python, TypeScript, JavaScript, SQL, Java |
 | **AI & Search** | Ollama, RAG, ChromaDB, LangChain, BM25, Docling, PyMuPDF4LLM |
-| **Web & UI** | React, Gradio, Tailwind CSS, Ant Design |
+| **Web & Data** | React, Next.js, PostgreSQL, Prisma, Gradio, Tailwind CSS, Ant Design |
 | **Desktop & Sensors** | PySide6/Qt, Pygame, Tobii Eye-Tracking, Lab Streaming Layer (LSL), BLE |
-| **Testing & Tools** | pytest, GitHub Actions, Docker, Git, Linux (Ubuntu), uv |
+| **Testing & Tools** | pytest, Vitest, GitHub Actions, Docker, Git, Linux (Ubuntu), uv |
