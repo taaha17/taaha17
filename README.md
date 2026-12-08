@@ -20,8 +20,8 @@ Desktop reading app for adults with ADHD in Python and PySide6/Qt. Automatically
 `Python` · `PySide6/Qt` · `Tobii Eye-Tracking` · `Lab Streaming Layer` · `Ollama` · `ChromaDB` · `Docling`
 
 ### HexiLexi — AI Vocabulary Companion · *Project Lead & Lead Dev* *(Private repo · [live on STREEN](https://streen-app.ais-lab.de/) · [report PDF](https://bytaha.me/hexilexi-paper.pdf) · [poster PDF](https://bytaha.me/hexilexi-poster.pdf))*
-German vocabulary learning module in React for 8-to-10-year-olds inside Rhine-Waal's live STREEN classroom platform. Splits slow 30–45 s prompts into a two-step local Ollama (Gemma 3:12b) pipeline with browser-side typo-tolerant grading, German voice input, and request queuing. Tested across 4 classroom sessions in 2 primary schools (N = 38).  
-`React` · `JavaScript` · `Ollama (Gemma 3:12b)` · `Ant Design`
+German vocabulary learning module in React and TypeScript for 8-to-10-year-olds inside Rhine-Waal's live STREEN classroom platform. Splits slow 30–45 s prompts into a two-step local Ollama (Gemma 3:12b) pipeline with browser-side typo-tolerant grading, German voice input, and request queuing. Tested across 4 classroom sessions in 2 primary schools (N = 38).  
+`React` · `TypeScript` · `Ollama (Gemma 3:12b)` · `Ant Design`
 
 ### [Movella DOT → LSL Pipeline](https://github.com/taaha17/movella-dot-lsl-pipeline) · *Open-Source Maintainer*
 Streams 16 channels per sensor at 30 Hz from Movella Xsens DOT wearable motion sensors over Bluetooth Low Energy into Lab Streaming Layer, with live dashboards, a 3D browser viewer, and Ubuntu/Windows setup guides.  
@@ -35,7 +35,7 @@ Private local search and chat assistant over 500+ pages of university regulation
 
 | Area | Tools |
 |---|---|
-| **Programming** | Python, JavaScript, TypeScript, SQL, Java |
+| **Programming** | Python, TypeScript, JavaScript, SQL, Java |
 | **AI & Search** | Ollama, RAG, ChromaDB, LangChain, BM25, Docling, PyMuPDF4LLM |
 | **Web & APIs** | React, FastAPI, Gradio, Tailwind CSS, Ant Design |
 | **Desktop, Sensors & Tools** | PySide6/Qt, Pygame, Tobii Eye-Tracking, Lab Streaming Layer (LSL), BLE, Git, Linux (Ubuntu), uv |
