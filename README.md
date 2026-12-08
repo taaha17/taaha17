@@ -28,8 +28,8 @@ Streams 16 channels per sensor at 30 Hz from Movella Xsens DOT wearable motion s
 `Python` · `BLE` · `Lab Streaming Layer` · `NumPy` · `uv`
 
 ### [Zero — Local RAG Academic Advisor](https://github.com/taaha17/hsrw-rag-chatbot)
-Private local search and chat assistant over 500+ pages of university regulations and schedules, combining structured lookup routing with keyword (BM25) and vector (ChromaDB) search on Ollama.  
-`Python` · `LangChain` · `ChromaDB` · `Ollama` · `BM25` · `FastAPI` · `Gradio`
+Offline chatbot that answers students' timetable and module questions from 109 pages of university PDFs. It routes each question to timetable data parsed from the PDFs or to hybrid keyword (BM25) and vector (ChromaDB) search, answered by Llama 3.2 on Ollama. Routing accuracy rose from 70% to 90% on a 40-question blind test set; 71 pytest tests, Ruff and a Docker build run in GitHub Actions CI.  
+`Python` · `LangChain` · `ChromaDB` · `Ollama` · `BM25` · `Gradio` · `pytest` · `Docker` · `GitHub Actions`
 
 ## Stack
 
@@ -37,5 +37,6 @@ Private local search and chat assistant over 500+ pages of university regulation
 |---|---|
 | **Programming** | Python, TypeScript, JavaScript, SQL, Java |
 | **AI & Search** | Ollama, RAG, ChromaDB, LangChain, BM25, Docling, PyMuPDF4LLM |
-| **Web & APIs** | React, FastAPI, Gradio, Tailwind CSS, Ant Design |
-| **Desktop, Sensors & Tools** | PySide6/Qt, Pygame, Tobii Eye-Tracking, Lab Streaming Layer (LSL), BLE, Git, Linux (Ubuntu), uv |
+| **Web & UI** | React, Gradio, Tailwind CSS, Ant Design |
+| **Desktop & Sensors** | PySide6/Qt, Pygame, Tobii Eye-Tracking, Lab Streaming Layer (LSL), BLE |
+| **Testing & Tools** | pytest, GitHub Actions, Docker, Git, Linux (Ubuntu), uv |
